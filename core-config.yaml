@@ -1,0 +1,15 @@
+# AIOS Project Configuration
+project:
+  name: "Curso AR Automotivo"
+  description: "Landing page de vendas para curso de AR automotivo"
+  version: "0.1.0"
+
+boundary:
+  frameworkProtection: true
+
+development:
+  defaultSquad: "web-landing-pages"
+  storyFormat: "markdown"
+  branches:
+    pattern: "feature/{story-id}-{story-slug}"
+    protection: true

@@ -1,0 +1,21 @@
+{
+  "name": "curso-ar-automotivo",
+  "version": "0.1.0",
+  "description": "Landing page de vendas para Curso Completo de AR Automotivo",
+  "main": "index.js",
+  "scripts": {
+    "dev": "echo 'Development server'",
+    "build": "echo 'Build'",
+    "test": "echo 'Tests'",
+    "lint": "echo 'Lint'",
+    "typecheck": "echo 'Type checking'"
+  },
+  "keywords": [
+    "ar-automotivo",
+    "curso",
+    "landing-page"
+  ],
+  "author": "Sergi",
+  "license": "MIT",
+  "devDependencies": {}
+}
